@@ -1,0 +1,8 @@
+azure-functions
+openai
+requests
+pyautogui
+pyscreeze
+Pillow
+pywinauto
+azure-cognitiveservices-speech
